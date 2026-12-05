@@ -15,7 +15,11 @@
 
 ## 宣传视频
 
-[▶️ myDV 2.4 宣传视频](https://youtu.be/yeTvMUA5-0k)
+<p align="center">
+  <a href="https://youtu.be/yeTvMUA5-0k">
+    <img src="https://i.ytimg.com/vi/yeTvMUA5-0k/maxresdefault.jpg" alt="myDV 2.4 宣传视频" width="640" style="border-radius: 16px;">
+  </a>
+</p>
 
 ## 界面
 
